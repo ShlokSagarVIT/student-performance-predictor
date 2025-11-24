@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Result</h2>
+
+<p><strong>Passed:</strong> {{ "Yes" if prediction == 1 else "No" }}</p>
+
+<h3>Study Suggestions</h3>
+<ul>
+  {% for t in suggestion %}
+    <li>{{ t }}</li>
+  {% endfor %}
+</ul>
+
+<a href="/">Try Again</a>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% block content %}
+<form method="post" action="/predict">
+    <label>Age <input name="age" type="number" required></label>
+    <label>Study Time <input name="study_time" type="number" required></label>
+    <label>Failures <input name="failures" type="number" required></label>
+    <label>Absences <input name="absences" type="number" required></label>
+    <label>Previous Grade <input name="previous_grade" type="number" required></label>
+    <button type="submit">Predict</button>
+</form>
+{% endblock %}
